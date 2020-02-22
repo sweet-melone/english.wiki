@@ -1,5 +1,5 @@
-**English for Beginners: Intensive English Speaking Course** <br/>
-**[Udemy 自学课程]  强化英语口语 和 听力** <br/>
+**[English for Beginners: Intensive English Speaking Course](https://cutt.ly/Gr0neOA)** <br/>
+**[[Udemy 自学课程]  强化英语口语 和 听力](https://cutt.ly/Gr0neOA)** <br/>
 
 ***
 
@@ -7,6 +7,9 @@ English speaking course. 66 Hours of English language speaking, English listenin
 
 英语口语课程。66小时的英语口语，英语听力练习。1000个英语单词
 <br/><br/>
+
+[<img src="https://res.cloudinary.com/dfzem0ogd/image/upload/v1582370884/01-languages/01-english/001_cgg3ji.jpg">](https://cutt.ly/Gr0neOA)	
+
 
 **课程内容**
 
