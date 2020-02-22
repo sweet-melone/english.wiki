@@ -1,5 +1,5 @@
 **[Survival English for Travel and Holidays](https://cutt.ly/Pr0nurj)**<br/>
-**[[Udemy 自学课程]  旅行中的英语会话](https://cutt.ly/Pr0nurj)**
+**[[Udemy 自学课]  旅行中的英语会话](https://cutt.ly/Pr0nurj)**
 
 
 ***
