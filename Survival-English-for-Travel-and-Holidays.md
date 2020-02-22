@@ -1,5 +1,5 @@
-**Survival English for Travel and Holidays**<br/>
-**[Udemy 自学课程]  旅行中的英语会话**
+**[Survival English for Travel and Holidays](https://cutt.ly/Pr0nurj)**<br/>
+**[[Udemy 自学课程]  旅行中的英语会话](https://cutt.ly/Pr0nurj)**
 
 
 ***
@@ -8,6 +8,9 @@ Learn phrases and vocabulary that will help you during your holiday
 
 学习在假期中对您有帮助的词组和词汇
 <br/><br/>
+
+[<img src="https://res.cloudinary.com/dfzem0ogd/image/upload/v1582371551/01-languages/01-english/002_ffcydv.jpg">](https://cutt.ly/Pr0nurj)	
+
 
 **课程内容**
 
