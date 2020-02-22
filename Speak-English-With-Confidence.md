@@ -1,5 +1,5 @@
 **[Speak English With Confidence: English Speaking Course](https://cutt.ly/yr0noZ5)**<br/>
-**[[Udemy 自学课程]  如何自信开口说英语](https://cutt.ly/yr0noZ5)**
+**[[Udemy 自学课]  如何自信开口说英语](https://cutt.ly/yr0noZ5)**
 
 
 ***
