@@ -1,5 +1,5 @@
 **[English for Beginners: Intensive English Speaking Course](https://cutt.ly/Gr0neOA)** <br/>
-**[[Udemy 自学课程]  强化英语口语 和 听力](https://cutt.ly/Gr0neOA)** <br/>
+**[[Udemy 自学课]  强化英语口语 和 听力](https://cutt.ly/Gr0neOA)** <br/>
 
 ***
 
