@@ -8,9 +8,9 @@ Improve your English Speaking skills, learn new vocabulary and start speaking ab
 
 提高英语口语技能，学习新词汇并开始讲常见的会话话题。
 
-<br/><br/>
-
 [<img src="https://res.cloudinary.com/dfzem0ogd/image/upload/v1582372534/01-languages/01-english/003_wdt0ma.jpg">](https://cutt.ly/yr0noZ5)	
+
+<br/><br/>
 
 **课程内容**
 
@@ -20,7 +20,7 @@ Improve your English Speaking skills, learn new vocabulary and start speaking ab
 * Improve your English Listening skills - listen to a native speaker<br/>
 * Develop your English Vocabulary using online activities and create your own vocabulary booklet<br/>
 
-<br/><br/>
+<br/>
 
 * 自信而自然地讲各种日常话题的英语<br/>
 * 增强英语口语能力-像当地人一样流利地说英语<br/>
@@ -29,3 +29,6 @@ Improve your English Speaking skills, learn new vocabulary and start speaking ab
 * 使用在线活动开发英语词汇并创建自己的词汇手册<br/>
 
 
+***
+更多自修课 <br/>
+https://github.com/sweet-melone/english
