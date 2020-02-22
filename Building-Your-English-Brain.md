@@ -31,4 +31,8 @@ Learn to start thinking in English so that you can stop translating in your head
 * 遵循常规养成良好的习惯。<br/>
 
 
+***
+
+更多自修课 <br/>
+https://github.com/sweet-melone/english
 
