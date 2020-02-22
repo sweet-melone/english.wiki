@@ -8,7 +8,7 @@ Learn to start thinking in English so that you can stop translating in your head
 
 学会开始用英语思考，这样您就可以停止翻译，更快地掌握英语。
 
-
+[<img src="https://res.cloudinary.com/dfzem0ogd/image/upload/v1582373267/01-languages/01-english/005_h5u9ff.jpg">](https://cutt.ly/fr0nKdR)
 
 <br/><br/>
 
@@ -19,7 +19,7 @@ Learn to start thinking in English so that you can stop translating in your head
 * Express ideas creatively, rather than using set phrases.<br/>
 * Use new English vocabulary and phrases with confidence.<br/>
 * Connect and speak about abstract ideas. <br/>
-* Follow a routine to build excellent habits. <br/>
+* Follow a routine to build excellent habits. 
 
 <br/><br/>
 
