@@ -1,0 +1,34 @@
+**Building Your English Brain**	<br/>
+**[Udemy 自学课程]  用英语思维学英语， 努力超越印度三哥 **
+
+
+***
+
+Learn to start thinking in English so that you can stop translating in your head and become fluent in English faster.
+
+学会开始用英语思考，这样您就可以停止翻译，更快地掌握英语。
+
+
+
+<br/><br/>
+
+**课程内容**
+
+* Form thoughts in English. <br/>
+* Speak English easily without translating. <br/>
+* Express ideas creatively, rather than using set phrases.<br/>
+* Use new English vocabulary and phrases with confidence.<br/>
+* Connect and speak about abstract ideas. <br/>
+* Follow a routine to build excellent habits. <br/>
+
+<br/><br/>
+
+* 用英语形成思想。<br/>
+* 轻松说英语，无需翻译。<br/>
+* 创造性地表达想法，而不是使用固定短语。<br/>
+* 放心使用新的英语词汇和短语。<br/>
+* 连接并谈论抽象思想。<br/>
+* 遵循常规养成良好的习惯。<br/>
+
+
+
