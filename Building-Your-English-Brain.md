@@ -1,5 +1,5 @@
 **Building Your English Brain**	<br/>
-**[Udemy 自学课程] 用英语思维学英语，努力超越印度三哥 **
+**[Udemy 自学课程] 用英语思维学英语, 努力超越印度三哥**
 
 
 ***
