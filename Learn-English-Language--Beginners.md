@@ -1,5 +1,5 @@
 **[Complete English Course: Learn English Language Beginners](https://cutt.ly/rr0nmty)** <br/>
-**[[Udemy 自学课程]  私教老外零基础学英语](https://cutt.ly/rr0nmty)**
+**[[Udemy 自学课]  私教老外零基础学英语](https://cutt.ly/rr0nmty)**
 
 
 ***
