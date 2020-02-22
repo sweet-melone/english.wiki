@@ -26,3 +26,9 @@ Take your English pronunciation to the next level. Learn how to make your senten
 * 长时间不停说话。<br/>
 * 建立肌肉记忆以自动说英语。<br/>
 
+
+***
+
+更多自修课<br/>
+https://github.com/sweet-melone/english
+
