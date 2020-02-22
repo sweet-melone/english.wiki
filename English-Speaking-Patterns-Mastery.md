@@ -27,3 +27,7 @@ Learn English patterns through lectures and listening and speaking practice, so 
 * 对英语及其工作原理有更深的了解。<br/>
 
 
+***
+
+更多自修课<br/>
+https://github.com/sweet-melone/english
