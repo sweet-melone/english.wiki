@@ -29,3 +29,9 @@ English speaking course. 66 Hours of English language speaking, English listenin
 * 您将学习理解英语电影和电视节目。<br/>
 * 课程结束后，您可以自由畅游世界，没有语言障碍<br/>
 * 课程结束后，您可以开始准备英语考试，例如托福，雅思，GMAT等。<br/>
+
+
+***
+
+更多自修课 <br/>
+https://github.com/sweet-melone/english
