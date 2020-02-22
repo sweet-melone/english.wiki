@@ -29,3 +29,10 @@ Learn English for Beginners (A1->A2+) with a Native teacher: English Speaking, E
 * 在课程结束时，您将建立和发展您的英语口语，写作，阅读实践能力，以及流利性和语法准确性。<br/>
 
 
+***
+
+更多自修课 <br/>
+https://github.com/sweet-melone/english
+
+
+
