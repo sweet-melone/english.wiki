@@ -12,7 +12,7 @@ Learn English for Beginners (A1->A2+) with a Native teacher: English Speaking, E
 
 <br/><br/>
 
-**课程内容**
+**包含内容**
 
 * Start speaking real, grammatically correct English fluently, effortlessly and confidently today. <br/>
 * Improve your listening and English comprehension skills with native English through ear training and visual learning thanks to the native English speaking teacher, interactive board, subtitles and included .pdf materials.<br/>
