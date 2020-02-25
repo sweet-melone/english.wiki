@@ -11,7 +11,7 @@ English speaking course. 66 Hours of English language speaking, English listenin
 [<img src="https://res.cloudinary.com/dfzem0ogd/image/upload/v1582370884/01-languages/01-english/001_cgg3ji.jpg">](https://cutt.ly/Gr0neOA)	
 
 
-**课程内容**
+**包含内容**
 
 * You will learn over 1000 vital English words, expressions and idioms, and how to use them in real life.<br/>
 * You will learn the most important English grammar with tons of English speaking practice.<br/>
