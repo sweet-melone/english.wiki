@@ -13,7 +13,7 @@ Learn English patterns through lectures and listening and speaking practice, so 
 <br/><br/>
 
 
-**课程内容**
+**包含内容**
 
 * Speak English more confidently.<br/>
 * Better understand spoken English.<br/>
