@@ -13,7 +13,7 @@ Learn phrases and vocabulary that will help you during your holiday
 
 <br/><br/>
 
-**课程内容**
+**包含内容**
 
 * You will learn key vocabulary related to travelling in an English-speaking country
 <br/><br/>
