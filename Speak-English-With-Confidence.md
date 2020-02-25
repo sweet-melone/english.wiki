@@ -12,7 +12,7 @@ Improve your English Speaking skills, learn new vocabulary and start speaking ab
 
 <br/><br/>
 
-**课程内容**
+**包含内容**
 
 * Speak English confidently and naturally on a wide range of everyday topics<br/>
 * Build your English Speaking skills - speak English fluently, like a native<br/>
