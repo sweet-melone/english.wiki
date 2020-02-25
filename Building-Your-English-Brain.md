@@ -12,7 +12,7 @@ Learn to start thinking in English so that you can stop translating in your head
 
 <br/><br/>
 
-**课程内容**
+**包含内容**
 
 * Form thoughts in English. <br/>
 * Speak English easily without translating. <br/>
