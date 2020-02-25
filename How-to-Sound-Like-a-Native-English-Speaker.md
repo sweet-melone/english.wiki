@@ -12,7 +12,7 @@ Take your English pronunciation to the next level. Learn how to make your senten
 <br/><br/>
 
 
-**课程内容**
+**包含内容**
 
 * Speak English smoothly with confidence. <br/>
 * Use 'jumping' and 'linking' to connect common English sounds.<br/>
